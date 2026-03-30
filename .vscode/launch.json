@@ -1,0 +1,48 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "social_games_hub",
+            "cwd": "social_games_hub",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "social_games_hub (profile mode)",
+            "cwd": "social_games_hub",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "social_games_hub (release mode)",
+            "cwd": "social_games_hub",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "tourist_app",
+            "cwd": "tourist_app",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "tourist_app (profile mode)",
+            "cwd": "tourist_app",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "tourist_app (release mode)",
+            "cwd": "tourist_app",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        }
+    ]
+}
